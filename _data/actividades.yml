@@ -1,14 +1,220 @@
 fechas:
-- mes: Abril
-  dia: 28
+- mes: Mayo
+  dia: 11
   dianombre: Lunes
   year: 2027
   lugar: Auditorio "Javier Barros Sierra"
   place_index: 1
 
-- mes: Abril
-  dia: 28
+- mes: Mayo
+  dia: 11
   dianombre: Lunes
   year: 2027
   lugar: Aula Magna
   place_index: 2
+
+- mes: Mayo
+  dia: 12
+  dianombre: Martes
+  year: 2027
+  lugar: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 12
+  dianombre: Martes
+  year: 2027
+  lugar: Aula Magna
+  place_index: 2
+
+actividades:
+- mes: Mayo
+  dia: 11
+  nombre: Inauguración de la Feria del Empleo 2027
+  shortName: "Inauguración"
+  abstract: Con la presencia del Director de la Facultad
+  hora: 10:00 - 10:15 
+  lugar: Edificio principal de la Facultad de Ingeniería
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 11
+  nombre: FORD
+  shortName: "Sesión de atracción de talento Ford"
+  hora: 10:00 – 12:00 
+  lugar: Auditorio
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 11
+  nombre: HUAWEI
+  shortName: "Sesión de atracción de talento Huawei"
+  hora: 12:00 – 14:00 
+  lugar: Auditorio
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 11
+  nombre: Capital One
+  shortName: "Sesión de atracción de talento Capital One"
+  hora: 14:00 – 16:00 
+  lugar: Auditorio
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 11
+  nombre: "Instituto Mexicano del Petróleo"
+  shortName: "Sesión de atracción de talento IMP"
+  hora: 16:00 – 18:00 
+  lugar: Auditorio
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+# - mes: Mayo
+#   dia: 11
+#   nombre: FI
+#   shortName: "FI - UNAM"
+#   hora: 16:00 – 18:00 
+#   lugar: Auditorio
+#   recinto: Auditorio "Javier Barros Sierra"
+#   place_index: 1
+
+
+- mes: Mayo
+  dia: 12
+  nombre: Mota-Engil
+  shortName: "Sesión de atracción de talento Mota-Engil"
+  hora: 10:00 – 12:00 
+  lugar: Auditorio
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 12
+  nombre: Grupo México
+  shortName: "Sesión de atracción de talento Grupo México"
+  hora: 12:00 – 14:00 
+  lugar: Auditorio
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 12
+  nombre: EY
+  shortName: "Sesión de atracción de talento EY"
+  hora: 14:00 – 16:00 
+  lugar: Auditorio
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 12
+  nombre: ZTE
+  shortName: "Sesión de atracción de talento ZTE"
+  hora: 16:00 – 18:00 
+  lugar: Auditorio
+  recinto: Auditorio "Javier Barros Sierra"
+  place_index: 1
+
+- mes: Mayo
+  dia: 11
+  nombre: "Techint Ingeniería y Construcción"
+  shortName: "Sesión de atracción de talento Techint Ingeniería y Construcción"
+  hora: 12:00 – 14:00 
+  lugar: Aula Magna
+  recinto: Aula Magna
+  place_index: 2
+
+- mes: Mayo
+  dia: 11
+  nombre: Knight Piesold
+  shortName: "Sesión de atracción de talento Knight Piesold"
+  hora: 14:00 – 16:00 
+  lugar: Aula Magna
+  recinto: Aula Magna
+  place_index: 2
+
+- mes: Mayo
+  dia: 11
+  nombre: "Grupo Salinas"
+  shortName: "Sesión de atracción de talento Grupo Salinas"
+  hora: 16:00 – 18:00 
+  lugar: Aula Magna
+  recinto: Aula Magna
+  place_index: 2
+
+- mes: Mayo
+  dia: 12
+  nombre: "Puerto de Liverpool"
+  shortName: "Sesión de atracción de talento Puerto de Liverpool"
+  hora: 12:00 – 14:00 
+  lugar: Aula Magna
+  recinto: Aula Magna
+  place_index: 2
+
+- mes: Mayo
+  dia: 12
+  nombre: "Micron"
+  shortName: "Sesión de atracción de talento Micron"
+  hora: 14:00 – 16:00 
+  lugar: Aula Magna
+  recinto: Aula Magna
+  place_index: 2
+
+# - mes: Mayo
+#   dia: 12
+#   nombre: "FI - UNAM"
+#   shortName: "FI - UNAM"
+#   hora: 14:00 – 16:00 
+#   lugar: Aula Magna
+#   recinto: Aula Magna
+#   place_index: 2
+
+# - mes: Mayo
+#   dia: 12
+#   nombre: "ICA FLUOR"
+#   shortName: "Conferencia Ica Fluor"
+#   hora: 10:00 – 12:00 
+#   lugar: Auditorio
+#   recinto: Auditorio "Javier Barros Sierra"
+#   place_index: 1
+
+# - mes: Mayo
+#   dia: 12
+#   nombre: Grupo México
+#   shortName: "Conferencia Grupo México"
+#   hora: 12:00 – 14:00 
+#   lugar: Auditorio
+#   recinto: Auditorio "Javier Barros Sierra"
+#   place_index: 1
+
+# - mes: Mayo
+#   dia: 12
+#   nombre: Mota-Engil
+#   shortName: "Reclutamiento Micron"
+#   hora: 14:00 – 16:00 
+#   lugar: Aula Magna
+#   recinto: Aula Magna
+#   place_index: 2
+
+# - mes: Mayo
+#   dia: 12
+#   nombre: ZTE
+#   shortName: "Conferencia ZTE"
+#   hora: 16:00 – 18:00 
+#   lugar: Auditorio
+#   recinto: Auditorio "Javier Barros Sierra"
+#   place_index: 1
+
+# - mes: Mayo
+#   dia: 12
+#   nombre: Amazon
+#   shortName: "Conferencia Amazon"
+#   hora: 16:00 – 18:00 
+#   lugar: Aula Magna
+#   recinto: Aula Magna
+#   place_index: 2

@@ -1,5 +1,60 @@
 photos:
-- alt:  Agrupaciones Estudiantiles
+- alt:  Feria 2027
   width: 501
   height: 334
-  url: images/logo_flecha_02.png
+  url: images/stands/stand_audi.jpeg
+
+- alt:  Feria 2027
+  width: 501
+  height: 334
+  url: images/stands/stand_calidra.jpeg
+
+- alt:  Feria 2027
+  width: 501
+  height: 334
+  url: images/stands/stand_computrabajo.jpeg
+
+- alt:  Feria 2027
+  width: 400
+  height: 334
+  url: images/stands/stand_cryo.jpeg
+
+- alt:  Feria 2027
+  width: 400
+  height: 334
+  url: images/stands/stand_ey.jpeg
+
+- alt:  Feria 2027
+  width: 501
+  height: 334
+  url: images/stands/stand_ford.jpeg
+
+- alt:  Feria 2027
+  width: 501
+  height: 334
+  url: images/stands/stand_huawei.jpeg
+
+- alt:  Feria 2027
+  width: 400
+  height: 334
+  url: images/stands/stand_ica_flour.jpeg
+
+- alt:  Feria 2027
+  width: 400
+  height: 334
+  url: images/stands/stand_kpgm.jpeg
+
+- alt:  Feria 2027
+  width: 501
+  height: 334
+  url: images/stands/stand_mota.jpeg
+
+- alt:  Feria 2027
+  width: 501
+  height: 334
+  url: images/stands/stand_pg.jpeg
+
+- alt:  Feria 2027
+  width: 400
+  height: 334
+  url: images/stands/stand_slb.jpeg

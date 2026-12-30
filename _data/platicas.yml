@@ -1,27 +1,27 @@
 fechas:
-- mes: Abril
-  dia: 28
+- mes: Mayo
+  dia: 11
   dianombre: Lunes
   year: 2027
   lugar: Auditorio "Javier Barros Sierra"
   place_index: 1
 
-- mes: Abril
-  dia: 28
+- mes: Mayo
+  dia: 11
   dianombre: Lunes
   year: 2027
   lugar: Aula Magna
   place_index: 2
 
-- mes: Abril
-  dia: 29
+- mes: Mayo
+  dia: 12
   dianombre: Martes
   year: 2027
   lugar: Auditorio "Javier Barros Sierra"
   place_index: 1
 
-- mes: Abril
-  dia: 29
+- mes: Mayo
+  dia: 12
   dianombre: Martes
   year: 2027
   lugar: Aula Magna
@@ -31,17 +31,17 @@ fechas:
 
 platicas:
 
-- conferencista_foto: images/logo_feria_2027.jpeg
-  conferencista_linkedin: "Inauguración de la Agrupaciones Estudiantiles"
+- conferencista_foto: images/logo_feria_2027.png
+  conferencista_linkedin: "Inauguración de la Feria del Empleo 2027"
   conferencista_nombre: "Inauguración"
-  conferencia_nombre:  "Inauguración de la Agrupaciones Estudiantiles"
+  conferencia_nombre:  "Inauguración de la Feria del Empleo 2027"
   conferencia_lugar: "Auditorio 'Javier Barros Sierra'"
   conferencia_hora: 10:00 – 10:15
   conferencia_abstract: "Con la presencia del Director de la Facultad"
   conferencia_empresa: "Inauguración de la Feria 2027"
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
+  conferencia_fecha: 11 Mayo 2026
+  mes: Mayo
+  dia: 11
   place_index: 1
   image_width: 130
   image_height: 70px
@@ -51,14 +51,14 @@ platicas:
 - conferencista_foto: images/companies/ford.png
   conferencista_linkedin: ""
   conferencista_nombre: FORD
-  conferencia_nombre: "Atracción de talento Ford"
+  conferencia_nombre: "Sesión de atracción de talento Ford."
   conferencia_hora: 10:00 – 12:00
   conferencia_lugar: Auditorio "Javier Barros Sierra"
   conferencia_abstract:  "¡Forma parte de nuestra nueva generación!"
   conferencia_empresa: FORD
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
+  conferencia_fecha: 11 Mayo 2026
+  mes: Mayo
+  dia: 11
   place_index: 1
   image_width: 130
   image_height: 30px
@@ -67,47 +67,63 @@ platicas:
 - conferencista_foto: images/companies/huawei_final.png
   conferencista_linkedin: HUAWEI
   conferencista_nombre:  HUAWEI
-  conferencia_nombre: Plática HUAWEI
+  conferencia_nombre: "Sesión de atracción de talento HUAWEI."
   conferencia_hora: 12:00 – 14:00
   conferencia_lugar: Auditorio "Javier Barros Sierra"
   conferencia_abstract:  Conoce nuestras áreas de desarrollo y encuentra información acerca de nuestro proceso de selección.
   conferencia_empresa: HUAWEI
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
+  conferencia_fecha: 11 Mayo 2026
+  mes: Mayo
+  dia: 11
   place_index: 1
   image_width: 80
   image_height: 50px
   image_flyer: ""
 
-- conferencista_foto: images/companies/gerdau.png
-  conferencista_linkedin: Gerdau Corsa
-  conferencista_nombre:  Gerdau Corsa
-  conferencia_nombre: Reclutamiento de Gerdau Corsa
-  conferencia_hora: 12:00 – 14:00
-  conferencia_lugar: Aula Magna
-  conferencia_abstract:  Reclutamiento de Gerdau Corsa
-  conferencia_empresa: Gerdau Corsa
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
-  place_index: 2
-  image_width: 80
-  image_height: 20px
-  image_flyer: ""
-
 - conferencista_foto: images/companies/CapitalOne.png
   conferencista_linkedin: Capital One
-  conferencista_nombre:  Capital One
-  conferencia_nombre: Plática Capital One
+  conferencista_nombre:  "Capital One"
+  conferencia_nombre: "Sesión de atracción de talento  Capital One."
   conferencia_hora: 14:00 – 16:00
   conferencia_lugar: Auditorio "Javier Barros Sierra"
   conferencia_abstract:  Conoce nuestras áreas de desarrollo y encuentra información acerca de nuestro proceso de selección.
   conferencia_empresa: Capital One
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
+  conferencia_fecha: 11 Mayo 2026
+  mes: Mayo
+  dia: 11
   place_index: 1
+  image_width: 80
+  image_height: 40px
+  image_flyer: ""
+
+- conferencista_foto: images/companies/imp.png
+  conferencista_linkedin: Instituto Mexicano del Petróleo
+  conferencista_nombre:  Instituto Mexicano del Petróleo
+  conferencia_nombre: "Sesión de atracción de talento Instituto Mexicano del Petróleo."
+  conferencia_hora: 16:00 – 18:00
+  conferencia_lugar: Auditorio "Javier Barros Sierra"
+  conferencia_abstract:  Conoce nuestras áreas de desarrollo y encuentra información acerca de nuestro proceso de selección.
+  conferencia_empresa: Instituto Mexicano del Petróleo
+  conferencia_fecha: 11 Mayo 2026
+  mes: Mayo
+  dia: 11
+  place_index: 1
+  image_width: 80
+  image_height: 40px
+  image_flyer: ""
+
+- conferencista_foto: images/companies/techint.jpeg
+  conferencista_linkedin: Techint Ingeniería y Construcción
+  conferencista_nombre: Techint Ingeniería y Construcción
+  conferencia_nombre: "Sesión de atracción de talento Ingeniería y Construcción."
+  conferencia_hora: 12:00 – 14:00
+  conferencia_lugar: Aula Magna
+  conferencia_abstract:  Reclutamiento Techint
+  conferencia_empresa: Techint
+  conferencia_fecha: 11 Mayo 2026
+  mes: Mayo
+  dia: 11
+  place_index: 2
   image_width: 80
   image_height: 40px
   image_flyer: ""
@@ -115,182 +131,165 @@ platicas:
 - conferencista_foto: images/companies/knightpiesold.png
   conferencista_linkedin: Knight Piesold
   conferencista_nombre:  Knight Piesold
-  conferencia_nombre: Reclutamiento Knight Piesold
+  conferencia_nombre: "Sesión de atracción de talento Knight Piesold."
   conferencia_hora: 14:00 – 16:00
   conferencia_lugar: Aula Magna
   conferencia_abstract:  Reclutamiento Knight Piesold
   conferencia_empresa: Knight Piesold
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
+  conferencia_fecha: 11 Mayo 2026
+  mes: Mayo
+  dia: 11
   place_index: 2
   image_width: 80
   image_height: 40px
   image_flyer: ""
 
-- conferencista_foto: images/companies/audi.png
-  conferencista_linkedin: AUDI
-  conferencista_nombre:  AUDI
-  conferencia_nombre: Plática AUDI
-  conferencia_hora: 16:00 – 18:00
-  conferencia_lugar: Auditorio "Javier Barros Sierra"
-  conferencia_abstract:  Conoce nuestras áreas de desarrollo y encuentra información acerca de nuestro proceso de selección.
-  conferencia_empresa: AUDI
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
-  place_index: 1
-  image_width: 100
-  image_height: 50px
-  image_flyer: ""
-
-- conferencista_foto: images/companies/berman.jpeg
-  conferencista_linkedin: Karla Berman
-  conferencista_nombre:  Karla Berman
-  conferencia_nombre: 'Los 5 ingredientes de los unicornios'
-  conferencia_hora: 16:30 – 18:00
-  conferencia_lugar: Auditorio "Javier Barros Sierra"
-  conferencia_abstract:  'Sobre Innovación y entrepreneurship'
-  conferencia_empresa: Karla Berman
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
-  place_index: 1
-  image_width: 100
-  image_height: 0px
-  image_flyer: "images/companies/flyers/flyer_berman.jpeg"
-  conferencia_mId: berman
-
-- conferencista_foto: images/companies/amazon.svg
-  conferencista_linkedin: Amazon
-  conferencista_nombre:  Amazon
-  conferencia_nombre: Reclutamiento Amazon
+- conferencista_foto: images/companies/gruposalinas.svg
+  conferencista_linkedin: Grupo Salinas
+  conferencista_nombre:  Grupo Salinas
+  conferencia_nombre: "Sesión de atracción de talento Grupo Salinas."
   conferencia_hora: 16:00 – 18:00
   conferencia_lugar: Aula Magna
-  conferencia_abstract:  Reclutamiento Amazon
-  conferencia_empresa: Amazon
-  conferencia_fecha: 28 Abril 2027
-  mes: Abril
-  dia: 28
-  place_index: 2
-  image_width: 80
-  image_height: 40px
-  image_flyer: ""
-
-
-- conferencista_foto: images/companies/icafluor.jpg
-  conferencista_linkedin: ICA FLUOR
-  conferencista_nombre: "Ica Fluor"
-  conferencia_nombre: "Talento de la Facultad de Ingeniería"
-  conferencia_hora: 10:00 – 12:00
-  conferencia_lugar: Auditorio "Javier Barros Sierra"
-  conferencia_abstract:  Conoce nuestras áreas de desarrollo y encuentra información acerca de nuestro proceso de selección.
-  conferencia_empresa: ICA FLUOR
-  conferencia_fecha: 29 Abril 2027
-  mes: Abril
-  dia: 29
-  place_index: 1
-  image_width: 130
-  image_height: 40px
-  image_flyer: "images/companies/flyers/flyer_ica_fluor.jpg"
-  conferencia_mId: icafluor
-
-- conferencista_foto: images/companies/gmexico.svg
-  conferencista_linkedin: ""
-  conferencista_nombre: Grupo México
-  conferencia_nombre: "¡Forma parte de nuestra nueva generación!"
-  conferencia_hora: 12:00 – 14:00
-  conferencia_lugar: Auditorio "Javier Barros Sierra"
-  conferencia_abstract:  "Únete y desarrolla tu talento con nosotros"
-  conferencia_empresa: Grupo México
-  conferencia_fecha: 29 Abril 2027
-  mes: Abril
-  dia: 29
-  place_index: 1
-  image_width: 200
-  image_height: 30px
-  image_flyer: ""
-
-- conferencista_foto: images/companies/motaengine.png
-  conferencista_linkedin: Mota-Engil
-  conferencista_nombre:  Mota-Engil
-  conferencia_nombre: Reclutamiento Mota-Engil
-  conferencia_hora: 12:00 – 14:00
-  conferencia_lugar: Aula Magna
-  conferencia_abstract:  Reclutamiento Mota-Engil
-  conferencia_empresa: Mota-Engil
-  conferencia_fecha: 29 Abril 2027
-  mes: Abril
-  dia: 29
+  conferencia_abstract:  Plática Grupo Salinas
+  conferencia_empresa: Grupo Salinas
+  conferencia_fecha: 11 Mayo 2026
+  mes: Mayo
+  dia: 11
   place_index: 2
   image_width: 80
   image_height: 80px
   image_flyer: ""
 
-- conferencista_foto: images/companies/ey_logo.svg
-  conferencista_linkedin: ey
+# - conferencista_foto: images/companies/audi.png
+#   conferencista_linkedin: AUDI
+#   conferencista_nombre:  AUDI
+#   conferencia_nombre: Plática AUDI
+#   conferencia_hora: 16:00 – 18:00
+#   conferencia_lugar: Auditorio "Javier Barros Sierra"
+#   conferencia_abstract:  Conoce nuestras áreas de desarrollo y encuentra información acerca de nuestro proceso de selección.
+#   conferencia_empresa: AUDI
+#   conferencia_fecha: 11 Mayo 2026
+#   mes: Mayo
+#   dia: 11
+#   place_index: 1
+#   image_width: 100
+#   image_height: 50px
+#   image_flyer: ""
+
+
+
+- conferencista_foto: images/companies/motaengine.png
+  conferencista_linkedin: Mota-Engil
+  conferencista_nombre:  Mota-Engil
+  conferencia_nombre: "Sesión de atracción de talento Mota-Engil."
+  conferencia_hora: 10:00 – 12:00
+  conferencia_lugar: Auditorio "Javier Barros Sierra"
+  conferencia_abstract:  Reclutamiento Mota-Engil
+  conferencia_empresa: Mota-Engil
+  conferencia_fecha: 12 Mayo 2026
+  mes: Mayo
+  dia: 12
+  place_index: 1
+  image_width: 80
+  image_height: 80px
+  image_flyer: ""
+
+- conferencista_foto: images/companies/gmexico.svg
+  conferencista_linkedin: ""
+  conferencista_nombre: Grupo México
+  conferencia_nombre: "Sesión de atracción de talento Grupo México."
+  conferencia_hora: 12:00 – 14:00
+  conferencia_lugar: Auditorio "Javier Barros Sierra"
+  conferencia_abstract:  "Únete y desarrolla tu talento con nosotros"
+  conferencia_empresa: Grupo México
+  conferencia_fecha: 12 Mayo 2026
+  mes: Mayo
+  dia: 12
+  place_index: 1
+  image_width: 200
+  image_height: 30px
+  image_flyer: ""
+
+- conferencista_foto: images/companies/ey_logo.png
+  conferencista_linkedin: EY
   conferencista_nombre: EY
-  conferencia_nombre: "Talento de la Facultad de Ingeniería"
+  conferencia_nombre: "Sesión de atracción de talento EY."
   conferencia_hora: 14:00 – 16:00
   conferencia_lugar: Auditorio "Javier Barros Sierra"
   conferencia_abstract:  "Forma parte de nuestra nueva generación!"
   conferencia_empresa: EY
-  conferencia_fecha: 29 Abril 2027
-  mes: Abril
-  dia: 29
+  conferencia_fecha: 12 Mayo 2026
+  mes: Mayo
+  dia: 12
   place_index: 1
   image_width: 80
   image_height: 60px
   image_flyer: ""
 
-- conferencista_foto: images/companies/micron.png
-  conferencista_linkedin: Micron
-  conferencista_nombre:  Micron
-  conferencia_nombre: Reclutamiento Micron
-  conferencia_hora: 14:00 – 16:00
-  conferencia_lugar: Aula Magna
-  conferencia_abstract:  Reclutamiento Micron
-  conferencia_empresa: Micron
-  conferencia_fecha: 29 Abril 2027
-  mes: Abril
-  dia: 29
-  place_index: 2
-  image_width: 80
-  image_height: 20px
-  image_flyer: ""
 
 - conferencista_foto: images/companies/zte.png
   conferencista_linkedin: ZTE
   conferencista_nombre: "ZTE"
-  conferencia_nombre: "Sesión de reclutamiento"
+  conferencia_nombre: "Sesión de atracción de talento ZTE."
   conferencia_hora: 16:00 – 18:00
   conferencia_lugar: Auditorio "Javier Barros Sierra"
   conferencia_abstract:  "Sesión de reclutamiento"
   conferencia_empresa: ZTE
-  conferencia_fecha: 29 Abril 2027
-  mes: Abril
-  dia: 29
+  conferencia_fecha: 12 Mayo 2026
+  mes: Mayo
+  dia: 12
   place_index: 1
   image_width: 80
   image_height: 20px
   image_flyer: ""
 
-
-- conferencista_foto: images/companies/amazon.svg
-  conferencista_linkedin: Amazon
-  conferencista_nombre:  Amazon
-  conferencia_nombre: Reclutamiento Amazon
-  conferencia_hora: 16:00 – 18:00
+- conferencista_foto: images/companies/LiverpoolColor.png
+  conferencista_linkedin: Puerto de Liverpool
+  conferencista_nombre:  Puerto de Liverpool
+  conferencia_nombre: "Sesión de atracción de talento Puerto de Liverpool."
+  conferencia_hora: 12:00 – 14:00
   conferencia_lugar: Aula Magna
-  conferencia_abstract:  Reclutamiento Amazon
-  conferencia_empresa: Amazon
-  conferencia_fecha: 29 Abril 2027
-  mes: Abril
-  dia: 29
+  conferencia_abstract:  Puerto de Liverpool
+  conferencia_empresa: Puerto de Liverpool
+  conferencia_fecha: 12 Mayo 2026
+  mes: Mayo
+  dia: 12
   place_index: 2
   image_width: 80
   image_height: 40px
   image_flyer: ""
 
+
+- conferencista_foto: images/companies/micron.png
+  conferencista_linkedin: Micron
+  conferencista_nombre: Micron
+  conferencia_nombre: "Sesión de atracción de talento Micron."
+  conferencia_hora: 14:00 – 16:00
+  conferencia_lugar: Aula Magna
+  conferencia_abstract:  Reclutamiento Micron
+  conferencia_empresa: Micron
+  conferencia_fecha: 12 Mayo 2026
+  mes: Mayo
+  dia: 12
+  place_index: 2
+  image_width: 80
+  image_height: 40px
+  image_flyer: ""
+
+# - conferencista_foto: images/companies/escudo.gif
+#   conferencista_linkedin: FI - UNAM
+#   conferencista_nombre:  FI - UNAM
+#   conferencia_nombre: Plática FI - UNAM
+#   conferencia_hora: 16:00 – 18:00
+#   conferencia_lugar: Aula Magna
+#   conferencia_abstract:  Plática FI - UNAM
+#   conferencia_empresa: FI - UNAM
+#   conferencia_fecha: 12 Mayo 2026
+#   mes: Mayo
+#   dia: 12
+#   place_index: 2
+#   image_width: 80
+#   image_height: 40px
+#   image_flyer: ""
 
 
