@@ -1,87 +1,55 @@
-        <div id="fb-root"></div>
-        <script>
-            (function(d, s, id) {
-                var js, fjs = d.getElementsByTagName(s)[0];
-                if (d.getElementById(id)) return;
-                js = d.createElement(s); js.id = id;
-                js.src = "//connect.facebook.net/es_ES/sdk.js#xfbml=1&version=v2.5";
-                fjs.parentNode.insertBefore(js, fjs);
-            }(document, 'script', 'facebook-jssdk'));
-        </script>
-        <!-- Header
-        ============================================= -->
-        <header id="header" class="sticky-style-2">
-            <div class="container clearfix">
-                <div id="logo" class="divcenter">
-                    <a href="http://www.unam.mx/"            class="standard-logo1" target="_blank">
-                        <img class="divcenter2" src="data:image/png;base64,{{ site.data.images.unam }}"       alt="UNAM" title="UNAM">
+  <!-- ======= Header ======= -->
+  <header id="header" class="header fixed-top">
+    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+            <span>&nbsp;</span>
+            <img class="divcenter3" src="data:image/png;base64,{{ site.data.images.ingenieria }}" alt="Facultad de Ingenieria" title="Facultad de Ingenieria">
+        </a>
+        <nav id="navbar" class="navbar">
+            <ul>
+                <li><a class="nav-link scrollto" href="index.html"   >Home</a></li>
+                <li><a class="nav-link scrollto" href="empresas.html">Empresas</a></li>
+                <li><a class="nav-link scrollto" href="platicas.html">Platicas</a></li>
+                <li><a class="nav-link scrollto" href="stands.html"  >Agenda</a></li>
+                <li><a class="nav-link scrollto" href="horarios.html">Horarios</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarScrollingDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                      Contacto
                     </a>
-                    <a href="http://www.ingenieria.unam.mx/" class="standard-logo2">                
-                        <img class="divcenter3" src="data:image/png;base64,{{ site.data.images.ingenieria }}" alt="Facultad de Ingenieria" title="Facultad de Ingenieria">
-                    </a>
-                    <a href="http://www.unam.mx/"            class="standard-logo3" target="_blank"></a>
-                    <a href="http://www.unam.mx/" class="standard-logo3" target="_blank">
-                        <img src="/images/logo_1.png" alt="UNAM" title="UNAM">
-                    </a>
-                    <a href="http://www.ingenieria.unam.mx/" class="standard-logo4">
-                        <img src="/images/logo_3.png" alt="Facultad de Ingenieria" title="Facultad de Ingenieria">
-                    </a>
-                    <a href="http://www.unam.mx/"            class="standard-logo5" target="_blank">
-                        <img src="images/unam_02.png" alt="UNAM" title="UNAM">
-                    </a>
-                    <a href="http://www.ingenieria.unam.mx/" class="standard-logo6">                
-                        <img src="images/logo_4.png" alt="Facultad de Ingenieria" title="Facultad de Ingenieria">
-                    </a>
-                </div>
-                <!--
-                <div class="row">
-                    <div class="col-md-6 text-left standard-logo1">
-                        <a class="d-inline-block" href="http://www.unam.mx" target="_blank">
-                            <img src="data:image/png;base64,{{ site.data.images.unam }}" alt="UNAM">
-                        </a>
-                        <a class="d-inline-block" href="http://www.ingenieria.unam.mx" target="_blank">
-                            <img src="data:image/png;base64,{{ site.data.images.ingenieria }}" alt="INGENIERÍA">
-                        </a>
-                    </div>
-                    <div class="col-md-6 col-xs-12 text-right standard-logo2 ">
-                        <img src="data:image/png;base64,{{ site.data.images.usecad }}" style="height:120px;" alt="USECAD">
-                    </div>
-                </div>
-                -->
-            </div>
-            <div id="header-wrap">
-                <!-- Menu 
-                ============================================= -->
-                <nav id="primary-menu" class="style-2 center">
-                    <div class="container clearfix">
-                        <div id="primary-menu-trigger"><i class="icon-reorder"></i></div>
-                        <ul class="sf-menu" style="touch-action: pan-y;">
-                            <li><a href="index.html"                       ><div>Inicio          </div></a></li>
-                            <li><a href="http://www.ingenieria.unam.mx/index.php"><div>Nuestra Facultad</div></a></li>
-                            <li><a href="http://www.administracion.ingenieria.unam.mx/CLS/protocolos_emergencia.html"                                    target="_blank"><div>Protocolos de Emergencia</div></a></li>
-                            <li><a  target="_blank"><div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div></a></li>
-                            <li class="dropdown parent open">
-                                <a class="dropdown-toggle" data-toggle="dropdown">Contacto</a>
-                                <div class="dropdown-menu" style="width:400px;">
-                                    <div class="panel panel-default panelcustom">
-                                        <div class="panel-heading">
-                                            Ing. Felipe de Jesús Cadena Peralta
-                                        </div>
-                                        <div class="panel-body">
-                                            <a href="tel:+5548865658"><i class="icon-phone"></i> 55 4886 5658</a>
-                                            <a href="mailto:bolsa_fi@unam.mx"><i class="icon-mail"></i> felipedejesuscdn@gmail.com</a>
-                                            <a href="mailto:felipedejesuscdn@gmail.com"><i class="icon-mail"></i> bolsa_fi@unam.mx</a>
-                                            <a href="https://www.facebook.com/bolsatrabajofi" target="_blank">
-                                                <i class="icon-facebook"></i>Síguenos
-                                            </a>
-                                            <br>
-                                            <br>
-                                        </div>
-                                    </div>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                </nav>
-            </div>
-        </header>
+                    <ul class="dropdown-menu-left" aria-labelledby="navbarScrollingDropdown">
+                        <div class="container-fluid">
+                            <a class="navbar-brand">Ing. Felipe de Jesús Cadena Peralta</a>
+                            <form class="d-flex row">
+                                <label class="form-control col-12">
+                                    <a href="tel:+5548865658">55 4886 5658<i class="icon-phone icon"></i></a>
+                                </label>
+                                <label class="form-control col-12">
+                                    <a href="mailto:bolsa_fi@unam.mx">felipedejesuscdn@gmail.com<i class="icon-mail icon"></i> </a>
+                                </label>
+                                <label class="form-control col-12">
+                                    <a href="mailto:felipedejesuscdn@gmail.com">bolsa_fi@unam.mx<i class="icon-mail icon"></i></a>
+                                </label>
+                                <label class="form-control col-12">
+                                    <a href="https://www.facebook.com/bolsatrabajofi" target="_blank">Síguenos<i class="icon-facebook icon"></i></a>
+                                </label>
+                            </form>
+                          </div>
+                    </ul>
+                </li>
+                    
+                <li><a href="http://www.ingenieria.unam.mx/index.php" target="_blank">Nuestra Facultad</a></li>
+                <li><a href="http://www.administracion.ingenieria.unam.mx/CLS/protocolos_emergencia.html">Protocolos de Emergencia</a></li>
+                
+                
+            </ul>
+            <i class="bi mobile-nav-toggle bi-list"></i>
+        </nav><!-- .navbar -->
+    </div>
+</header><!-- End Header -->
+
+<style>
+    .icon{
+        font-size: 24px !important;
+        font-weight: bold;
+    }
+</style>
